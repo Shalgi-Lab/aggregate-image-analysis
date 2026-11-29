@@ -1,0 +1,7 @@
+{
+  "pixel_size_um": 0.32161643430291614,
+  "min_aggregate_px": 21,
+  "max_aggregate_px": 777,
+  "expression_region": "cytoplasm",
+  "expression_threshold": 200
+}
